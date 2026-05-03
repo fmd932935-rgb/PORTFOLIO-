@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thumbnail Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    background: linear-gradient(#000, #111);
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* 🔥 HERO SECTION */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: radial-gradient(circle at center, #111, #000);
+}
+
+.hero h1 {
+    font-size: 60px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 20px rgba(255,255,255,0.3);
+}
+
+.hero p {
+    color: #aaa;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* 🖼️ PORTFOLIO */
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 60px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 15px;
+    transition: 0.4s;
+    box-shadow: 0 0 20px rgba(255,255,255,0.08);
+}
+
+.card img:hover {
+    transform: scale(1.08);
+}
+
+/* 🏁 FOOTER */
+.footer {
+    text-align: center;
+    padding: 40px;
+    color: gray;
+    margin-top: 50px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🔥 COVER / HERO -->
+<div class="hero">
+    <div>
+        <h1>MY THUMBNAIL PORTFOLIO</h1>
+        <p>Cinematic YouTube Thumbnail Designer</p>
+    </div>
+</div>
+
+<!-- 🖼️ THUMBNAILS -->
+<div class="container">
+    <div class="grid">
+
+        <div class="card"><img src="thumb1.jpg"></div>
+        <div class="card"><img src="thumb2.jpg"></div>
+        <div class="card"><img src="thumb3.jpg"></div>
+        <div class="card"><img src="thumb4.jpg"></div>
+        <div class="card"><img src="thumb5.jpg"></div>
+        <div class="card"><img src="thumb6.jpg"></div>
+
+    </div>
+</div>
+
+<!-- 🏁 FOOTER -->
+<div class="footer">
+    © 2026 Your Name
+</div>
+
+</body>
+</html>
